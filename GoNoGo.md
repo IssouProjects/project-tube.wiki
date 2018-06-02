@@ -34,6 +34,6 @@
 - OpenGL bas nivo
 
 ### Libs
-- SFML pour les inputs/réseaux/fenetres/sons
+- SFML pour les inputs/réseaux/fenetres/sons ou SDL
 - OpenGL/GLUT/GLU/GLFW
 - TensorFlow
